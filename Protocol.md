@@ -4,16 +4,16 @@ MobWrite is a (mostly) symmetrical system with the server executing the same alg
 
 Client:
 
-  u:fraser
-  F:34:abcdef
-  d:41:=200 -7 +Hello =100
-  <blank>
+    u:fraser
+    F:34:abcdef
+    d:41:=200 -7 +Hello =100
+    <blank>
 
 Server:
 
-  f:42:abcdef
-  d:34:=305
-  <blank>
+    f:42:abcdef
+    d:34:=305
+    <blank>
 
 In this case the client identifies itself as user 'fraser'. The client then identifies the file of interest to be 'abcdef' and that the last patches received for this file were to create server>client version 34. The client then issues a change request, in this case the first 200 characters are unchanged, the next 7 characters (which might be 'Goodbye') are deleted, the word 'Hello' is inserted, and the remaining 100 characters are unchanged. These changes apply to client>server version 41 and would create version 42. A blank line terminates the request.
 
